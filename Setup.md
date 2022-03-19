@@ -1,4 +1,6 @@
-Dieser Guide setzt voraus, dass Python 3 bereits installiert ist.
+## Virtuelle Umgebung
+
+Installiere Python 3 von [hier](https://www.python.org/downloads/), falls du Python noch nicht installiert hast.
 
 Als erstes muss eine virtuelle Umgebung erstellt werden:
 
