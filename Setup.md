@@ -14,7 +14,7 @@ Erstelle den Ordner `.vscode` und darin die Datei `settings.json`. Die Datei sol
       "python.terminal.activateEnvInCurrentTerminal": true,
       "python.defaultInterpreterPath": "./.venv/bin/python",
       "files.associations": {
-        html": "jinja-html"
+        "html": "jinja-html"
       }
     }
 
@@ -31,7 +31,7 @@ Erstelle den Ordner `.vscode` und darin die Datei `settings.json`. Die Datei sol
       "python.terminal.activateEnvInCurrentTerminal": true,
       "python.defaultInterpreterPath": "./.venv/Scripts/python",
       "files.associations": {
-        html": "jinja-html"
+        "html": "jinja-html"
       }
     }
 
