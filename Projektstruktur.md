@@ -6,7 +6,7 @@ In unserem Fall sieht das wie folgt aus:
 
 ### Model
 
-Die Models befinden sich im `models` Ordner. Sie repräsentieren Tabellen auf der Datenbank und definieren, die Logik für diese Modelle.
+Die Models befinden sich im `models` Ordner. Sie repräsentieren Tabellen auf der Datenbank und definieren die Logik für diese Modelle.
 
 ### View
 
